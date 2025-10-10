@@ -1,4 +1,3 @@
-````markdown
 # Next.js SaaS Starter Kit
 
 ## Tech Stack
