@@ -55,7 +55,7 @@ Before setting up the project, ensure you have the following installed:
    Example connection string for PostgreSQL:
    ```text
    postgresql://user:password@host:port/database
-````
+```
 
 Recommended database providers: Supabase, PlanetScale, or Neon.
 
